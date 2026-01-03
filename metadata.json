@@ -1,0 +1,7 @@
+{
+  "name": "Missing Person AI Tracker",
+  "description": "A high-performance AI platform for registering missing persons and matching sightings using advanced computer vision and Gemini-powered analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
